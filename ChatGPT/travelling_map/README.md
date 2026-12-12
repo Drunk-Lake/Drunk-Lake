@@ -1,6 +1,6 @@
 # 城市旅游地图与景点攻略
 
-本目录收录 22 个城市和地区的交互地图及 TXT 攻略。地图可以按区县、景点名称和已核实的景区等级筛选，并查看景点介绍与资料来源。
+本目录收录 23 个城市和地区的交互地图及 TXT 攻略。地图可以按区县、景点名称和已核实的景区等级筛选，并查看景点介绍与资料来源。
 
 ## 打开地图
 
@@ -48,6 +48,7 @@ GitHub Pages 部署完成后，在下方城市目录点击对应的 `.html` 文�
 | --- | --- | --- |
 | 常州市 | [常州市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E5%B8%B8%E5%B7%9E%E5%B8%82/%E5%B8%B8%E5%B7%9E%E5%B8%82.html) | [攻略](%E5%B8%B8%E5%B7%9E%E5%B8%82/%E5%B8%B8%E5%B7%9E%E5%B8%82.txt) |
 | 南京市 | [南京市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E5%8D%97%E4%BA%AC%E5%B8%82/%E5%8D%97%E4%BA%AC%E5%B8%82.html) | [攻略](%E5%8D%97%E4%BA%AC%E5%B8%82/%E5%8D%97%E4%BA%AC%E5%B8%82.txt) |
+| 淮安市 | [淮安市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E6%B7%AE%E5%AE%89%E5%B8%82/%E6%B7%AE%E5%AE%89%E5%B8%82.html) | [攻略](%E6%B7%AE%E5%AE%89%E5%B8%82/%E6%B7%AE%E5%AE%89%E5%B8%82.txt) |
 | 盐城市 | [盐城市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E7%9B%90%E5%9F%8E%E5%B8%82/%E7%9B%90%E5%9F%8E%E5%B8%82.html) | [攻略](%E7%9B%90%E5%9F%8E%E5%B8%82/%E7%9B%90%E5%9F%8E%E5%B8%82.txt) |
 | 泰州市 | [泰州市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E6%B3%B0%E5%B7%9E%E5%B8%82/%E6%B3%B0%E5%B7%9E%E5%B8%82.html) | [攻略](%E6%B3%B0%E5%B7%9E%E5%B8%82/%E6%B3%B0%E5%B7%9E%E5%B8%82.txt) |
 | 南通市 | [南通市.html](https://drunk-lake.github.io/Drunk-Lake/ChatGPT/travelling_map/%E5%8D%97%E9%80%9A%E5%B8%82/%E5%8D%97%E9%80%9A%E5%B8%82.html) | [攻略](%E5%8D%97%E9%80%9A%E5%B8%82/%E5%8D%97%E9%80%9A%E5%B8%82.txt) |
